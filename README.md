@@ -8,7 +8,7 @@ computed results.
 
 
 
-Scope. This platform supports *commercial* decision-making. It does not address
+This platform supports *commercial* decision-making. It does not address
 diagnosis, treatment selection, dosing, or prescribing for any individual patient, and the assistant refuses clinical questions by design.
 
 ---
