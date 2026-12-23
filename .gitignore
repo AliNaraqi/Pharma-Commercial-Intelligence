@@ -1,0 +1,23 @@
+# Local CMS warehouse — regenerate with `python main.py`
+data/**
+!data/.gitkeep
+
+# Experiment tracking
+mlflow.db
+mlruns/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Planning notes kept local
+Pharma-Commercial-Intelligence-Plan.md

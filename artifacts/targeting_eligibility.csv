@@ -1,0 +1,5 @@
+rule,cohorts_checked,rejected,rejection_rate
+cohort_large_enough,1022,442,0.4324853228962818
+adoption_observed,1022,376,0.3679060665362035
+benchmark_defined,1022,275,0.2690802348336595
+ALL_RULES,1022,628,0.6144814090019569

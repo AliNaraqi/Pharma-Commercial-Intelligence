@@ -1,0 +1,22 @@
+table,check,status,detail,metric
+fact_provider_year,not_empty,pass,"5,302,235 rows",5302235.0
+fact_drug_geo_year,not_empty,pass,"447,136 rows",447136.0
+fact_drug_specialty_year,not_empty,pass,"320,800 rows",320800.0
+fact_provider_year,schema,pass,,
+fact_provider_year,"unique(npi, year)",pass,unique,0.0
+fact_provider_year,non_negative,pass,,0.0
+fact_provider_year,year_coverage,pass,5 years 2020-2024,5.0
+fact_provider_year,yearly_scale,pass,stable year over year,0.0
+fact_provider_year,suppression_rate,pass,56.3% of provider-drug rows have suppressed beneficiary counts (CMS suppresses 1-10),0.5633476019092857
+fact_provider_year,null_rate(specialty),pass,"0.00% null (12/5,302,235), tolerance 5%",2.2631965576780358e-06
+fact_provider_year,null_rate(state),pass,"0.00% null (0/5,302,235), tolerance 2%",0.0
+fact_provider_year,null_rate(total_claims),pass,"0.00% null (0/5,302,235), tolerance 0%",0.0
+fact_provider_year,range(total_claims),pass,,0.0
+fact_provider_year,range(cost_per_claim),pass,,0.0
+fact_provider_year,range(generic_share),pass,,0.0
+fact_drug_geo_year,"unique(brand_name, generic_name, state, year)",pass,unique,0.0
+fact_drug_geo_year,non_negative,pass,,0.0
+fact_drug_geo_year,year_coverage,pass,5 years 2020-2024,5.0
+fact_drug_geo_year,null_rate(brand_name),pass,"0.00% null (0/447,136), tolerance 0%",0.0
+fact_provider_year,region_mapping,pass,all state codes mapped,0.0
+rollups,claims_reconcile,pass,"provider 6,783,882,117 vs drug 6,783,882,117 claims (0.00% gap)",0.0

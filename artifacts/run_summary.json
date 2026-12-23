@@ -1,0 +1,165 @@
+{
+  "started_at": "2026-12-23T03:54:18+00:00",
+  "source": "CMS Medicare Part D Prescribers - by Provider and Drug",
+  "ingest": "skipped",
+  "years_available": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "validation": "21/21 checks passed, 0 warning(s), 0 error(s)",
+  "validation_passed": true,
+  "forecast": {
+    "wape": 0.051761325311165306,
+    "best_baseline": "national_scaled",
+    "best_baseline_wape": 0.055995138769807065,
+    "beats_baseline": true,
+    "train_years": [
+      2021,
+      2022,
+      2023
+    ],
+    "holdout_years": [
+      2024
+    ]
+  },
+  "segmentation": {
+    "k": 8,
+    "silhouette": 0.24679601844040022,
+    "providers": 883987
+  },
+  "targeting": {
+    "drug": "Atorvastatin Calcium",
+    "year": 2024,
+    "targets": 5000.0,
+    "cohorts_eligible": 394.0,
+    "cohort_rejection_rate": 0.6144814090019569,
+    "total_opportunity_claims": 1754275.2318427027,
+    "total_opportunity_cost": 16591924.803519811,
+    "opportunity_in_top_decile": 0.15823922296878162,
+    "share_non_adopters": 0.367,
+    "share_below_benchmark": 0.633,
+    "median_headroom": 318.16446508927277
+  },
+  "adaptive": {
+    "release": {
+      "ingested_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "published_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "new_years": [],
+      "latest_ingested": 2024,
+      "latest_published": 2024
+    },
+    "drift": [
+      {
+        "feature": "cost_per_claim",
+        "baseline_year": 2020,
+        "current_year": 2024,
+        "psi": 0.07363488191309463,
+        "status": "stable",
+        "baseline_median": 35.12744360902256,
+        "current_median": 35.35106060606061,
+        "median_change": 0.006365877333032177
+      },
+      {
+        "feature": "days_per_claim",
+        "baseline_year": 2020,
+        "current_year": 2024,
+        "psi": 0.021573837939055564,
+        "status": "stable",
+        "baseline_median": 33.69946091644205,
+        "current_median": 34.03221776814564,
+        "median_change": 0.009874248508860761
+      },
+      {
+        "feature": "distinct_drugs",
+        "baseline_year": 2020,
+        "current_year": 2024,
+        "psi": 0.01246000148262562,
+        "status": "stable",
+        "baseline_median": 8.0,
+        "current_median": 9.0,
+        "median_change": 0.125
+      },
+      {
+        "feature": "total_drug_cost",
+        "baseline_year": 2020,
+        "current_year": 2024,
+        "psi": 0.010464416658569044,
+        "status": "stable",
+        "baseline_median": 8160.53,
+        "current_median": 9560.719999999998,
+        "median_change": 0.17158076742564488
+      },
+      {
+        "feature": "total_claims",
+        "baseline_year": 2020,
+        "current_year": 2024,
+        "psi": 0.008624002158255204,
+        "status": "stable",
+        "baseline_median": 202.0,
+        "current_median": 232.0,
+        "median_change": 0.14851485148514842
+      },
+      {
+        "feature": "generic_share",
+        "baseline_year": 2020,
+        "current_year": 2024,
+        "psi": 0.0077389350956753415,
+        "status": "stable",
+        "baseline_median": 0.8177913260357489,
+        "current_median": 0.8059701492537313,
+        "median_change": -0.014455003869166538
+      }
+    ],
+    "model_health": {
+      "status": "healthy",
+      "wape": 0.051761325311165306,
+      "best_baseline": "national_scaled",
+      "best_baseline_wape": 0.055995138769807065,
+      "margin_vs_baseline": 0.07561037532287818
+    },
+    "decision": {
+      "should_retrain": false,
+      "reasons": [],
+      "signals": {
+        "new_years": [],
+        "material_drift_features": [],
+        "moderate_drift_features": [],
+        "model_status": "healthy"
+      }
+    }
+  },
+  "kpis": {
+    "latest_year": 2024,
+    "prior_year": 2023,
+    "total_claims": 1479628807.0,
+    "total_cost": 226740902130.59033,
+    "claims_growth": 0.06175564922372821,
+    "cost_growth": 0.06606555706590117,
+    "prescribers": 1139455,
+    "beneficiaries": 408025424.0,
+    "cost_per_claim": 153.24174621222437,
+    "generic_share": 0.7609265172950908,
+    "distinct_drugs": 3868,
+    "distinct_specialties": 182,
+    "forecast_claims_next_year": 1563188708.0,
+    "forecast_cost_next_year": 251977699205.32367,
+    "forecast_growth": 0.05647355647895277,
+    "years_covered": 5
+  },
+  "duration_s": 89.2
+}

@@ -1,0 +1,33 @@
+# Pharmaceutical Commercial Intelligence Platform
+# Real CMS Medicare Part D data. Every dependency is free and runs locally.
+# No API keys, no cloud services. Python 3.10+ (developed on 3.11).
+
+# --- data processing -------------------------------------------------------
+pandas>=2.0,<3.0
+numpy>=1.24,<3.0
+
+# --- warehouse / columnar store --------------------------------------------
+# DuckDB reads the CMS Parquet store in place; the .duckdb file holds only
+# views, so it stays a few MB against ~500 MB of Parquet.
+duckdb>=0.10
+
+# --- CMS acquisition -------------------------------------------------------
+requests>=2.31           # CMS data catalog + streaming CSV download
+
+# --- machine learning ------------------------------------------------------
+scikit-learn>=1.3        # MiniBatchKMeans segmentation, scaling, cluster metrics
+xgboost>=2.0             # annual demand forecasting (panel model)
+
+# --- experiment tracking ---------------------------------------------------
+mlflow>=2.9              # local SQLite backend; no tracking server required
+
+# --- dashboard -------------------------------------------------------------
+streamlit>=1.30
+plotly>=5.18
+
+# --- testing ---------------------------------------------------------------
+pytest>=7.4
+
+# The local LLM assistant talks to Ollama over HTTP (requests, above).
+# Install Ollama separately from https://ollama.com and run:
+#     ollama pull llama3.2
