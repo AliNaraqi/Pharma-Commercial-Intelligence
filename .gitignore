@@ -14,8 +14,4 @@ __pycache__/
 venv/
 *.egg-info/
 
-# OS / editor
-.DS_Store
-.idea/
-.vscode/
 
